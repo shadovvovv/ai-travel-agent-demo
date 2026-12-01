@@ -76,10 +76,10 @@ VALIDATION.md    本次实际验证结果
 
 ## GitHub Pages 部署
 
-**本次没有创建仓库、提交代码或部署到外网。** 以下步骤由你在选定仓库后执行；如需代为实际部署，还需明确仓库与授权。
+**源码与报告截图已上传至私有仓库 [shadovvovv/ai-travel-agent-demo](https://github.com/shadovvovv/ai-travel-agent-demo)。GitHub Pages 尚未发布。** 如需发布可访问的网页，可在获得发布授权后按以下步骤操作；私有仓库的 Pages 可用性取决于账号方案。
 
 1. 在 GitHub 创建或选择用于本原型的仓库。公共仓库通常是最直接的选择；私有仓库的 Pages 可用性取决于账号方案。
-2. 将 `ai-travel-agent` 文件夹**里面的文件**上传至目标仓库根目录，使根目录直接包含 `index.html`。请包括 `.nojekyll`。无需上传报告截图文件夹。
+2. 本仓库根目录已包含 `index.html`、`styles.css`、`app.js` 和 `.nojekyll`，可作为发布源。`report-figures/` 存放报告配图，不影响原型使用。
 3. 进入仓库 **Settings → Pages → Build and deployment**。
 4. Source 选择 **Deploy from a branch**；Branch 选择实际上传所在的分支（通常为 `main`），Folder 选择 **/(root)**，点击 Save。
 5. 等待 Pages 构建完成，并使用 GitHub 给出的网页地址。项目站点通常为 `https://用户名.github.io/仓库名/`。该格式仅为说明，不是本次已经发布的地址。
