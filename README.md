@@ -32,9 +32,9 @@ app.js       内置数据与交互逻辑
 
 ## GitHub Pages
 
-仓库根目录已经包含全部运行文件。启用 Pages 时，发布源选择 `main` 分支和 `/(root)`。文件采用相对路径，支持项目子路径。
+在线演示：[一起去京都](https://shadovvovv.github.io/ai-travel-agent-demo/)。
 
-私有仓库是否支持 Pages 取决于账号方案。当前仓库尚未启用 Pages。
+仓库已公开，并通过 `main` 分支的 `/(root)` 发布。文件采用相对路径，支持项目子路径。提交到发布分支后，GitHub Pages 会自动重新部署。
 
 ## 原型边界
 
