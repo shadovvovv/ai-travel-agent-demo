@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="AI Travel Agent 中文静态交互概念原型，以京都关西双人自由行为例。全部数据为模拟，无需 API。">
+  <title>一起去京都 · AI Travel Agent 概念原型</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <aside class="desktop-note" aria-label="原型说明">
+    <div class="brand-mark">旅</div><p class="eyebrow">AI TRAVEL AGENT</p>
+    <h1>把想去的地方，<br>变成一起走的路。</h1>
+    <p>京都 / 关西 · 双人自由行<br>从收藏灵感，到旅途回忆。</p>
+    <span class="prototype-label">非官方 · 静态交互概念原型</span>
+    <p class="desktop-small">页面内的 AI、导入、识别与协作均为本地模拟。<br>没有接入小红书、地图、预订或支付服务。</p>
+  </aside>
+  <div class="phone" id="phone">
+    <header class="topbar"><a class="wordmark" href="#inspiration">一起去<span>京都</span><small>AI 旅行搭子</small></a><button class="icon-button" id="about" aria-label="查看原型说明">ⓘ</button></header>
+    <div class="disclaimer">非官方概念原型 · 全部为模拟数据</div>
+    <main id="app" tabindex="-1"></main>
+    <nav class="bottom-nav" aria-label="主要模块" id="nav"></nav>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="dialog"><div id="dialog-content"></div><button class="button secondary wide" id="close-dialog">知道了</button></dialog>
+</body>
+</html>
